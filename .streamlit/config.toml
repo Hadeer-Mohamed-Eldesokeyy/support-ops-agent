@@ -1,0 +1,70 @@
+# Theme for the Support Ops Agent chat UI (light + dark; users can switch in the app settings).
+# Based on Streamlit's shadcn-dual template with an indigo brand accent.
+
+[theme]
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "10px"
+buttonRadius = "10px"
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+codeFontSize = "0.85rem"
+baseFontSize = 14
+headingFontSizes = ["32px", "26px", "20px", "17px", "15px", "14px"]
+headingFontWeights = [700, 650, 600, 600, 600, 600]
+linkUnderline = false
+
+[theme.light]
+primaryColor = "#4F46E5"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F6FA"
+codeBackgroundColor = "#EEF0F6"
+textColor = "#111827"
+linkColor = "#4F46E5"
+borderColor = "#E3E6EF"
+codeTextColor = "#3730A3"
+grayColor = "#6B7280"
+blueColor = "#3B82F6"
+greenColor = "#16A34A"
+redColor = "#DC2626"
+yellowColor = "#CA8A04"
+orangeColor = "#EA580C"
+violetColor = "#7C3AED"
+
+[theme.dark]
+primaryColor = "#818CF8"
+backgroundColor = "#0B0D14"
+secondaryBackgroundColor = "#151823"
+codeBackgroundColor = "#1E2230"
+textColor = "#F3F4F6"
+linkColor = "#A5B4FC"
+borderColor = "#262B3A"
+codeTextColor = "#C7D2FE"
+grayColor = "#9CA3AF"
+blueColor = "#60A5FA"
+greenColor = "#4ADE80"
+redColor = "#F87171"
+yellowColor = "#FACC15"
+orangeColor = "#FB923C"
+violetColor = "#A78BFA"
+
+[theme.light.sidebar]
+backgroundColor = "#F5F6FA"
+secondaryBackgroundColor = "#FFFFFF"
+codeBackgroundColor = "#EEF0F6"
+textColor = "#111827"
+borderColor = "#E3E6EF"
+primaryColor = "#4F46E5"
+linkColor = "#4F46E5"
+
+[theme.dark.sidebar]
+backgroundColor = "#07080D"
+secondaryBackgroundColor = "#151823"
+codeBackgroundColor = "#1E2230"
+textColor = "#F3F4F6"
+borderColor = "#262B3A"
+primaryColor = "#818CF8"
+linkColor = "#A5B4FC"
+
+[client]
+toolbarMode = "minimal"  # hide developer options (Deploy, rerun) in the top-right menu

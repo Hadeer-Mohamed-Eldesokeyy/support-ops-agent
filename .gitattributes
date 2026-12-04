@@ -1,0 +1,5 @@
+# Keep text files with LF in the repo; never touch line endings in binary files.
+* text=auto
+*.pdf binary
+*.db binary
+*.png binary

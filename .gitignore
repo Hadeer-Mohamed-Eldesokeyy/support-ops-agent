@@ -1,0 +1,17 @@
+# virtual environments
+venv/
+.venv/
+
+# secrets (keep .env.example)
+.env
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
